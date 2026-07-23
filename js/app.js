@@ -4,9 +4,6 @@ var app = angular.module("TechFestApp", []);
 app.controller("techFestController", function ($scope) {
 
 
-    // ==========================================
-    // TASK 1: EVENT DASHBOARD
-    // ==========================================
 
     $scope.eventName = "TechFest 2026";
 
@@ -22,9 +19,6 @@ app.controller("techFestController", function ($scope) {
     $scope.organizerColor = "blue";
 
 
-    // ==========================================
-    // TASK 2: PARTICIPANT LIST
-    // ==========================================
 
     $scope.participants = [
 
@@ -45,9 +39,6 @@ app.controller("techFestController", function ($scope) {
     ];
 
 
-    // ==========================================
-    // TASK 3: CATEGORIES
-    // ==========================================
 
     $scope.categories = [
 
@@ -66,34 +57,26 @@ app.controller("techFestController", function ($scope) {
     ];
 
 
-    // Select first category by default
-
     $scope.selectedCategory =
         $scope.categories[0];
 
 
-    // ==========================================
-    // NEW PARTICIPANT OBJECT
-    // ==========================================
+ 
 
     $scope.newParticipant = {};
 
 
-    // ==========================================
-    // TASK 8 & 9:
-    // FORM SUBMISSION
-    // ==========================================
+  
 
     $scope.submitRegistration =
         function (form) {
 
 
-            // Check whether form is valid
+           
 
             if (form.$valid) {
 
 
-                // Create participant object
 
                 var participant = {
 
@@ -112,14 +95,14 @@ app.controller("techFestController", function ($scope) {
                 };
 
 
-                // Add participant to array
+                
 
                 $scope.participants.push(
                     participant
                 );
 
 
-                // Clear input fields
+                
 
                 $scope.newParticipant = {};
 
@@ -131,7 +114,7 @@ app.controller("techFestController", function ($scope) {
                 form.$setUntouched();
 
 
-                // Success message
+               
 
                 alert(
                     "Participant registered successfully!"
